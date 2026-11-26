@@ -1,6 +1,6 @@
 # Form website
 
-Static website for Form, an iPhone app for keeping a personal record of a prescribed GLP-1 or peptide treatment. Served by GitHub Pages at https://victordov.github.io/form-app/.
+Static website for Form, an app for iPhone and Android for keeping a personal record of a prescribed GLP-1 or peptide treatment. Served by GitHub Pages at https://victordov.github.io/form-app/. The App Store listing, the Google Play listing and both apps link to the same pages: there is one privacy policy, one terms page and one support page for both platforms. Where the apps differ, the page says so ("On iPhone: … On Android: …").
 
 Plain HTML and one stylesheet. No JavaScript, no build step, no external fonts, no analytics, no CDN.
 
@@ -9,10 +9,10 @@ Plain HTML and one stylesheet. No JavaScript, no build step, no external fonts, 
 | Path | Page | Used as |
 | --- | --- | --- |
 | `index.html` | Overview | App Store Marketing URL |
-| `support/` | Support | App Store Support URL |
-| `privacy/` | Privacy Policy | App Store Privacy Policy URL, in-app link |
+| `support/` | Support | App Store Support URL, Google Play support website, in-app link |
+| `privacy/` | Privacy Policy | App Store Privacy Policy URL, Privacy Policy URL in Play Console, in-app link (iPhone and Android), the page Health Connect links to for Form on Android |
 | `health-data/` | Consumer Health Data Privacy Policy | Washington MHMDA / Nevada SB 370 policy, linked from the homepage and every footer |
-| `terms/` | Terms of Use | Subscription Terms of Use (EULA) link |
+| `terms/` | Terms of Use | Subscription Terms of Use (EULA) link on the App Store, Terms link in the Google Play listing and in both apps |
 | `404.html` | Not found | GitHub Pages error page |
 
 `style.css` holds the design tokens (light and dark) and all styles. `.nojekyll` turns off Jekyll processing.

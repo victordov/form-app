@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Support · Form</title>
-<meta name="description" content="Help with Form for iPhone: contact, backups and moving to a new iPhone, Apple Health, reminders, subscriptions, analytics and deleting your data.">
+<meta name="description" content="Help with Form on iPhone and Android: contact, backups and moving to a new phone, Apple Health and Health Connect, reminders, subscriptions, analytics and deleting your data.">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../style.css">
@@ -26,7 +26,7 @@
 
 <main id="main" class="wrap">
   <h1>Support</h1>
-  <p class="meta">Last updated November 18, 2026</p>
+  <p class="meta">Last updated November 27, 2026</p>
 
   <h2 id="contact">Contact</h2>
   <p>Email <a href="mailto:victordov@gmail.com">victordov@gmail.com</a>. We usually reply within a few business days.</p>
@@ -36,8 +36,8 @@
     <h2 id="topics">Topics</h2>
     <ul>
       <li><a href="#getting-started">Getting started</a></li>
-      <li><a href="#backups">Backups and moving to a new iPhone</a></li>
-      <li><a href="#apple-health">Apple Health</a></li>
+      <li><a href="#backups">Backups and moving to a new phone</a></li>
+      <li><a href="#health">Apple Health and Health Connect</a></li>
       <li><a href="#reminders">Reminders</a></li>
       <li><a href="#subscriptions">Subscriptions</a></li>
       <li><a href="#analytics">Usage analytics</a></li>
@@ -51,22 +51,25 @@
     <li>Form runs on iPhone with iOS 17 or later. There’s no account and no sign-in.</li>
     <li>Add the treatment your clinician prescribed, with the dose and schedule exactly as prescribed. Form doesn’t recommend, calculate or adjust doses.</li>
     <li>Log each dose as taken or skipped. Use the daily check-in for mood, energy (1 to 10), symptoms and notes, plus appetite, food noise and digestion if you track weight and appetite.</li>
-    <li>Add a widget for your next dose, say “Log my dose in Form” to Siri, or use Form on Apple Watch to record taken or skipped.</li>
-    <li>Setup asks about reminders, Apple Health and usage analytics. Each is optional, and you can change it later in <span class="ui">Account</span>.</li>
+    <li>On iPhone: add a widget for your next dose, say “Log my dose in Form” to Siri, or use Form on Apple Watch to record taken or skipped.</li>
+    <li>Setup asks about reminders, Apple Health (or Health Connect on Android) and usage analytics. Each is optional, and you can change it later in <span class="ui">Account</span>.</li>
   </ul>
 
-  <h2 id="backups">Backups and moving to a new iPhone</h2>
-  <p>Your records are stored only on your iPhone. Form doesn’t sync them with iCloud, so keep a backup.</p>
+  <h2 id="backups">Backups and moving to a new phone</h2>
+  <p>Your records are stored only on your phone. Form doesn’t sync them with iCloud or any other cloud service, so keep a backup.</p>
   <ul>
-    <li>Form keeps automatic daily backups on your iPhone, the last seven, in <span class="ui">Files › On My iPhone › Form › Backups</span>. These stay on the same phone.</li>
-    <li>To keep a copy somewhere else, go to <span class="ui">Account › Backup &amp; restore › Back up now</span>, then save the file to iCloud Drive or send it with AirDrop.</li>
-    <li>On the new iPhone, install Form. Then open the <span class="ui">.formbackup</span> file, or tap <span class="ui">Restore a backup</span> on the welcome screen.</li>
+    <li>Form keeps automatic daily backups on your phone, the last seven. These stay on the same phone. On iPhone: they are in <span class="ui">Files › On My iPhone › Form › Backups</span>. On Android: they are inside Form’s own storage, and a files app doesn’t show them.</li>
+    <li>To keep a copy somewhere else, go to <span class="ui">Account › Backup &amp; restore › Back up now</span>. On iPhone: save the file to iCloud Drive or send it with AirDrop. On Android: save it to your files or share it to another app.</li>
+    <li>On the new phone, install Form. Then open the <span class="ui">.formbackup</span> file, or tap <span class="ui">Restore a backup</span> on the welcome screen.</li>
     <li>Restoring replaces the records on that phone. Form saves a copy of the current records first.</li>
-    <li>If iCloud Backup or a computer backup is turned on for your iPhone, it also includes Form’s data.</li>
+    <li>A backup file made on iPhone restores on Android, and the other way round.</li>
+    <li>On iPhone: if iCloud Backup or a computer backup is turned on, it also includes Form’s data.</li>
+    <li>On Android: Form’s data is not part of Google’s cloud backup or of Android’s transfer to a new phone. A Form backup file is the only way to move your records.</li>
   </ul>
   <p class="note">A backup file contains your records. Once you save it somewhere else, keep it somewhere you trust.</p>
 
-  <h2 id="apple-health">Apple Health</h2>
+  <h2 id="health">Apple Health and Health Connect</h2>
+  <p>On iPhone, Form works with Apple Health:</p>
   <ul>
     <li>Connect Apple Health in <span class="ui">Health &amp; labs</span>. iOS asks which data you want to allow.</li>
     <li>With your permission, Form reads weight, height, body fat, waist circumference, sleep, steps, strength workouts, blood glucose, cycle days, dietary protein, fiber, calories and water. It saves the weight, waist and body fat you log in Form.</li>
@@ -74,22 +77,34 @@
     <li>To change permissions, open the Health app, then <span class="ui">Profile › Apps › Form</span>.</li>
     <li>Data Form saved to Apple Health stays there until you delete it in the Health app.</li>
   </ul>
+  <p>On Android, Form works with Health Connect:</p>
+  <ul>
+    <li>Connect Health Connect in <span class="ui">Health &amp; labs</span>. Android asks which data you want to allow.</li>
+    <li>With your permission, Form reads weight, height, body fat, sleep, steps, strength workouts, blood glucose, cycle days, dietary protein, fiber, calories and water. It saves the weight and body fat you log in Form. It doesn’t read or save waist circumference.</li>
+    <li>The Android app doesn’t import medications from Health Connect. A spreadsheet (CSV) from another tracker can be imported in <span class="ui">Account &amp; settings › Import past records</span>.</li>
+    <li>To change permissions, open Health Connect from the phone’s Settings.</li>
+    <li>Data Form saved to Health Connect stays there until you delete it in Health Connect.</li>
+  </ul>
 
   <h2 id="reminders">Reminders</h2>
   <ul>
-    <li>Allow notifications when Form asks. If you said no earlier, turn them on in <span class="ui">Settings › Notifications › Form</span>.</li>
-    <li>You choose the reminders: doses, refills, appointments and a daily check-in. They’re scheduled on your iPhone.</li>
-    <li>Medicine names are hidden on the lock screen. To show or hide the name for a plan, use the setting in the plan editor.</li>
-    <li>Press and hold a dose reminder to record <span class="ui">Taken</span> or <span class="ui">Skipped</span> without opening Form. Reminders follow your iPhone’s time zone, so a 9:00 dose stays at 9:00 when you travel.</li>
+    <li>Allow notifications when Form asks. If you said no earlier, turn them on. On iPhone: <span class="ui">Settings › Notifications › Form</span>. On Android: <span class="ui">Account › Notification settings</span> in Form.</li>
+    <li>You choose the reminders: doses, refills, appointments and a daily check-in. They’re scheduled on your phone.</li>
+    <li>Medicine names are hidden in reminders. To show or hide the name for a plan, use the setting in the plan editor.</li>
+    <li>Record <span class="ui">Taken</span> or <span class="ui">Skipped</span> from a dose reminder without opening Form. On iPhone, press and hold the reminder to see the buttons. Reminders follow your phone’s time zone, so a 9:00 dose stays at 9:00 when you travel.</li>
+    <li>On Android, battery-saving settings can hold a reminder back for some minutes. If reminders arrive late, tap <span class="ui">Deliver reminders exactly on time</span> in <span class="ui">Account</span>.</li>
   </ul>
 
   <h2 id="subscriptions">Subscriptions</h2>
   <ul>
-    <li>Form is used with a Form Pro membership: monthly, annual (with a 2-week free trial for eligible new subscribers) or lifetime.</li>
-    <li>If your membership ends, your records stay on your iPhone and you can still export them from the Form Pro screen. Reminders for your planned doses keep working.</li>
-    <li>To manage or cancel, open <span class="ui">Settings › your name › Subscriptions</span> on your iPhone. Cancel at least 24 hours before the end of the current period or trial to avoid renewal.</li>
-    <li>If you bought Form Pro and it isn’t showing, tap <span class="ui">Restore purchases</span> in <span class="ui">Account</span> or on the Form Pro screen.</li>
-    <li>Apple handles payments and refunds. To request a refund, go to <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</li>
+    <li>Form is used with a Form membership: Form Monthly, Form Annual (with a 2-week free trial for eligible new subscribers) or Form Lifetime.</li>
+    <li>If your membership ends, your records stay on your phone and you can still export them from the membership screen. Reminders for your planned doses keep working.</li>
+    <li>To manage or cancel on iPhone, open <span class="ui">Settings › your name › Subscriptions</span>. Cancel at least 24 hours before the end of the current period or trial to avoid renewal.</li>
+    <li>To manage or cancel on Android, open the Google Play app, then <span class="ui">profile picture › Payments &amp; subscriptions › Subscriptions</span>. Cancel before the end of the current period or trial to avoid renewal.</li>
+    <li>If you bought a membership and it isn’t showing, tap <span class="ui">Restore purchases</span> in <span class="ui">Account</span> or on the membership screen. Use the same Apple Account or Google account you bought it with.</li>
+    <li>A membership belongs to the store it was bought in. One bought on the App Store doesn’t carry over to the Android app, and one bought on Google Play doesn’t carry over to the iPhone app.</li>
+    <li>Apple handles payments and refunds for App Store purchases. To request a refund, go to <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</li>
+    <li>Google handles payments and refunds for Google Play purchases, under <a href="https://support.google.com/googleplay/answer/2479637">Google Play’s refund policies</a>.</li>
   </ul>
   <p>Prices and billing details are in the <a href="../terms/#subscriptions">Terms of Use</a>.</p>
 
@@ -97,7 +112,7 @@
   <ul>
     <li>Usage analytics is off unless you turn it on. Change it any time in <span class="ui">Account › Privacy › Share usage analytics</span>.</li>
     <li>Turning it off stops collection and resets the random ID.</li>
-    <li>It never includes medicine or peptide names, doses, symptoms, notes, measurements, lab values or anything from Apple Health.</li>
+    <li>It never includes medicine or peptide names, doses, symptoms, notes, measurements, lab values or anything from Apple Health or Health Connect.</li>
   </ul>
   <p>Details are in the <a href="../privacy/#analytics">Privacy Policy</a>.</p>
 
@@ -105,8 +120,8 @@
   <ul>
     <li><span class="ui">Account › Delete all data on this device</span> removes your records, attached lab files, photos and the backup files Form keeps on the phone. It also cancels reminders and resets analytics.</li>
     <li>Deleting the app also removes its data from the phone.</li>
-    <li>Backup files you saved elsewhere, and data saved to Apple Health, need to be deleted there.</li>
-    <li>Deleting data doesn’t cancel a subscription. Cancel it in <span class="ui">Settings › your name › Subscriptions</span>.</li>
+    <li>Backup files you saved elsewhere, and data saved to Apple Health or Health Connect, need to be deleted there.</li>
+    <li>Deleting data doesn’t cancel a subscription. On iPhone: cancel it in <span class="ui">Settings › your name › Subscriptions</span>. On Android: cancel it in the Google Play app, under <span class="ui">profile picture › Payments &amp; subscriptions › Subscriptions</span>.</li>
     <li>To ask about data we may hold, such as your support emails, email us. See <a href="../privacy/#your-rights">your rights</a>.</li>
   </ul>
 
